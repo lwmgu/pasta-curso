@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\pasta curso\bin\Debug\net8.0\pasta curso.exe
+C:\Users\fic\Desktop\pasta curso\bin\Debug\net8.0\pasta curso.deps.json
+C:\Users\fic\Desktop\pasta curso\bin\Debug\net8.0\pasta curso.runtimeconfig.json
+C:\Users\fic\Desktop\pasta curso\bin\Debug\net8.0\pasta curso.dll
+C:\Users\fic\Desktop\pasta curso\bin\Debug\net8.0\pasta curso.pdb
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\pasta curso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\pasta curso.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\pasta curso.AssemblyInfo.cs
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\pasta curso.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\pasta curso.dll
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\refint\pasta curso.dll
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\pasta curso.pdb
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\pasta curso.genruntimeconfig.cache
+C:\Users\fic\Desktop\pasta curso\obj\Debug\net8.0\ref\pasta curso.dll
